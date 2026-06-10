@@ -1,4 +1,4 @@
-# 🔱 ORION: Autonomous AI Operating System (AI-OS)
+# ORION: Autonomous AI Operating System (AI-OS)
 
 ORION is a state-of-the-art, offline-first Autonomous AI Operating System. It integrates cooperative multi-agent teams, hybrid vector-graph cognitive memory networks, screen vision perception, runtime plugin hot-reloading, self-improving prompt optimization, and a centralized control center.
 
