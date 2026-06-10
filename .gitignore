@@ -1,0 +1,13 @@
+data/assistant.db
+data/logs/
+data/screenshots/
+data/experiment_runs.json
+data/graph_memory.json
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.env
+.idea/
+.vscode/

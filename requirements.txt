@@ -1,0 +1,27 @@
+streamlit>=1.37.0
+requests>=2.31.0
+pydantic>=2.8.0
+pyyaml>=6.0.2
+urllib3>=2.0.0
+
+# RAG
+chromadb>=0.5.0
+
+# Scraping
+beautifulsoup4>=4.12.0
+lxml>=5.2.0
+
+# Browser Automation
+selenium>=4.20.0
+webdriver-manager>=4.0.0
+
+# Desktop Automation
+pyautogui>=0.9.50
+pyperclip>=1.9.0
+
+# Voice AI
+sounddevice>=0.4.7
+soundfile>=0.12.0
+pyttsx3>=2.90
+openai-whisper>=20231117
+numpy>=2.1.0

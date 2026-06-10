@@ -1,0 +1,7 @@
+{
+  "name": "HelloWorldPlugin",
+  "version": "1.0.0",
+  "author": "ORION Core Team",
+  "description": "A simple plugin that prints greetings and responds to basic test inputs.",
+  "permissions": ["network"]
+}

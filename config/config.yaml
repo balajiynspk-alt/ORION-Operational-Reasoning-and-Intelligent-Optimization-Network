@@ -1,0 +1,58 @@
+# Ollama server
+ollama:
+  host: "http://localhost:11434"
+  default_model: "llama3"
+  request_timeout: 60          # seconds before giving up on a single request
+  max_retries: 3               # exponential-backoff retry attempts
+
+# LLM generation hyper-parameters
+generation:
+  temperature: 0.7             # 0.0 = deterministic, 1.0 = very creative
+  top_p: 0.9                   # nucleus sampling
+  top_k: 40                    # top-k token sampling
+  repeat_penalty: 1.1          # penalise repeated tokens
+  num_predict: -1              # -1 = unlimited generation
+  num_ctx: 4096                # context window in tokens
+
+# Conversation memory
+memory:
+  short_term_limit: 20         # messages kept in prompt context
+  long_term_search_limit: 5    # raw memories fetched before re-ranking
+  long_term_context_items: 3   # top-ranked memories injected into system prompt
+
+# SQLite storage
+database:
+  path: "data/assistant.db"
+
+# Streamlit UI
+ui:
+  page_title: "Personalized AI Assistant"
+  page_icon: "🤖"
+
+# Safety guardrails
+safety:
+  require_approval: true
+  allowed_region: null          # e.g., [0, 0, 1920, 1080] or null for full screen
+  max_type_length: 500
+  blocked_hotkeys:
+    - "win"
+    - "alt+f4"
+    - "ctrl+alt+del"
+    - "ctrl+shift+esc"
+    - "super"
+
+# Voice Assistant options
+voice:
+  wake_word: "assistant"
+  whisper_model: "base"
+  vad_threshold: 0.03
+  silence_duration: 1.2
+  max_duration: 10.0
+
+# Browser Automation
+browser:
+  headless: true
+  user_agent_rotation: true
+  screenshot_dir: "data/screenshots"
+  profile_dir: "data/browser_profile"
+
